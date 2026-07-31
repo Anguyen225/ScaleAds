@@ -1,3 +1,23 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  :root {
+    /* Màu tím mặc định (Màu chủ đạo hiện tại của bạn) */
+    --color-brand-50: #faf5ff;
+    --color-brand-100: #f3e8ff;
+    --color-brand-500: #a855f7;
+    --color-brand-600: #9333ea;
+    --color-brand-700: #7e22ce;
+  }
+
+  /* Nếu bạn muốn đổi sang màu khác (ví dụ: Xanh dương) khi thêm class .theme-blue vào thẻ html hoặc body */
+  .theme-blue {
+    --color-brand-50: #eff6ff;
+    --color-brand-100: #dbeafe;
+    --color-brand-500: #3b82f6;
+    --color-brand-600: #2563eb;
+    --color-brand-700: #1d4ed8;
+  }
+}
