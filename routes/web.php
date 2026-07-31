@@ -2,9 +2,14 @@
 
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\ReviewController;
 
-Route::get('/', function () {
-    return view('welcome');
+Route::controller(ReviewController::class)->group(function () {
+    Route::get('/', 'index')->name('index');         // Đã sửa tên route thành 'home' để khớp với Navbar
+    Route::get('/catalog', 'catalog')->name('catalog');       // Thêm route Danh sách Review
+    Route::get('/leaderboard', 'leaderboard')->name('leaderboard'); // Thêm route Bảng xếp hạng
+    Route::get('/about', 'about')->name('about');           // Route Về chúng tôi
+    Route::get('/contact', 'contact')->name('contact');     // Thêm route Liên hệ
 });
 
 Route::get('/dashboard', function () {
